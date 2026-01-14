@@ -2,6 +2,10 @@
 SCS3/150967/2025
 SCS3/2498/2025
 SCS3/150379/2025*/
+
+//github link:https://github.com/Abdulwaheedka/C-Project
+
+
 #include <stdio.h>
 #include <stdlib.h>
 struct Vehicle {
